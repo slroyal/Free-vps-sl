@@ -1,0 +1,5 @@
+https://docs.google.com/document/d/1P5pY9VpHRZdu-SYoqwrDlupn3kwTZCyt6N7pnI_AVls/edit?tab=t.0
+
+
+
+bash <(curl -fsSL https://raw.githubusercontent.com/JishnuTheGamer/Host-Installer/refs/heads/main/Installer.sh) 
